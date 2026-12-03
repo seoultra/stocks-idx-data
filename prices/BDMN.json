@@ -14,8 +14,8 @@
         "note": "Fetched from the Yahoo Finance chart API after each IDX session. Yahoo's own split and rights adjustments are reversed so every price is the price that traded; the reversal is checked against the year-end prices in the annual reports and the IDX tick sizes."
     },
     "first_date": "2019-01-02",
-    "last_date": "2026-12-02",
-    "sessions": 1909,
+    "last_date": "2026-12-03",
+    "sessions": 1910,
     "columns": [
         "date",
         "open",
@@ -1933,6 +1933,7 @@
         ["2026-11-27",4720,4780,4660,4750,1605300],
         ["2026-11-30",4750,4750,4580,4700,1704200],
         ["2026-12-01",4680,4860,4670,4750,1494500],
-        ["2026-12-02",4750,4960,4740,4950,3470400]
+        ["2026-12-02",4750,4960,4740,4950,3470400],
+        ["2026-12-03",4960,5025,4900,4940,1569600]
     ]
 }
