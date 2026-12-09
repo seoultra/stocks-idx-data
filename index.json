@@ -10,7 +10,7 @@
     "repository": "https://github.com/seoultra/stocks-idx-data",
     "raw_base": "https://raw.githubusercontent.com/seoultra/stocks-idx-data/main/",
     "data_through": "2026-09-30",
-    "prices_through": "2026-12-08",
+    "prices_through": "2026-12-09",
     "units": {
         "money": "IDR billion, or USD million for issuers whose `currency` is \"USD\" (never converted)",
         "per_share": "IDR per share as printed (raw) — apply splits from corporate_actions.json using each value's share_basis",
@@ -49,9 +49,9 @@
             "prices": {
                 "file": "prices/BBRI.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
-                "last_close": 3020,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
+                "last_close": 3000,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bbri/"
@@ -76,9 +76,9 @@
             "prices": {
                 "file": "prices/BMRI.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
-                "last_close": 3960,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
+                "last_close": 3930,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bmri/"
@@ -103,9 +103,9 @@
             "prices": {
                 "file": "prices/BBNI.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
-                "last_close": 3580,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
+                "last_close": 3550,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bbni/"
@@ -130,9 +130,9 @@
             "prices": {
                 "file": "prices/BBCA.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 6050,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 5875,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bbca/"
@@ -157,9 +157,9 @@
             "prices": {
                 "file": "prices/BNGA.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 1655,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 1645,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bnga/"
@@ -184,9 +184,9 @@
             "prices": {
                 "file": "prices/NISP.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1909,
-                "last_close": 1185,
+                "last_date": "2026-12-09",
+                "sessions": 1910,
+                "last_close": 1175,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/nisp/"
@@ -211,8 +211,8 @@
             "prices": {
                 "file": "prices/BDMN.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1913,
+                "last_date": "2026-12-09",
+                "sessions": 1914,
                 "last_close": 4800,
                 "today": null
             },
@@ -238,9 +238,9 @@
             "prices": {
                 "file": "prices/BNII.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 166,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 164,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bnii/"
@@ -265,9 +265,9 @@
             "prices": {
                 "file": "prices/BRIS.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
-                "last_close": 1125,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
+                "last_close": 1105,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bris/"
@@ -292,9 +292,9 @@
             "prices": {
                 "file": "prices/PNBN.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
-                "last_close": 785,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
+                "last_close": 770,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/pnbn/"
@@ -319,9 +319,9 @@
             "prices": {
                 "file": "prices/MEGA.json",
                 "first_date": "2019-01-10",
-                "last_date": "2026-12-08",
-                "sessions": 1745,
-                "last_close": 1950,
+                "last_date": "2026-12-09",
+                "sessions": 1746,
+                "last_close": 1960,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/mega/"
@@ -346,9 +346,9 @@
             "prices": {
                 "file": "prices/BTPS.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
-                "last_close": 1115,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
+                "last_close": 1105,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/btps/"
@@ -373,9 +373,9 @@
             "prices": {
                 "file": "prices/BBTN.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
-                "last_close": 985,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
+                "last_close": 950,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bbtn/"
@@ -400,9 +400,9 @@
             "prices": {
                 "file": "prices/ARTO.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1855,
-                "last_close": 540,
+                "last_date": "2026-12-09",
+                "sessions": 1856,
+                "last_close": 520,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/arto/"
@@ -427,9 +427,9 @@
             "prices": {
                 "file": "prices/BBKP.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 34,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 33,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bbkp/"
@@ -481,9 +481,9 @@
             "prices": {
                 "file": "prices/AGRO.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1909,
-                "last_close": 111,
+                "last_date": "2026-12-09",
+                "sessions": 1910,
+                "last_close": 109,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/agro/"
@@ -508,9 +508,9 @@
             "prices": {
                 "file": "prices/BJBR.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
-                "last_close": 735,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
+                "last_close": 730,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bjbr/"
@@ -535,9 +535,9 @@
             "prices": {
                 "file": "prices/BBYB.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1884,
-                "last_close": 163,
+                "last_date": "2026-12-09",
+                "sessions": 1885,
+                "last_close": 157,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bbyb/"
@@ -562,9 +562,9 @@
             "prices": {
                 "file": "prices/BBHI.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1904,
-                "last_close": 575,
+                "last_date": "2026-12-09",
+                "sessions": 1905,
+                "last_close": 550,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bbhi/"
@@ -589,9 +589,9 @@
             "prices": {
                 "file": "prices/BNLI.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 1505,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 1455,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bnli/"
@@ -616,9 +616,9 @@
             "prices": {
                 "file": "prices/BANK.json",
                 "first_date": "2021-02-01",
-                "last_date": "2026-12-08",
-                "sessions": 1390,
-                "last_close": 200,
+                "last_date": "2026-12-09",
+                "sessions": 1391,
+                "last_close": 196,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bank/"
@@ -643,9 +643,9 @@
             "prices": {
                 "file": "prices/BSIM.json",
                 "first_date": "2019-01-03",
-                "last_date": "2026-12-08",
-                "sessions": 1867,
-                "last_close": 715,
+                "last_date": "2026-12-09",
+                "sessions": 1868,
+                "last_close": 700,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bsim/"
@@ -670,9 +670,9 @@
             "prices": {
                 "file": "prices/AMAR.json",
                 "first_date": "2020-01-09",
-                "last_date": "2026-12-08",
-                "sessions": 1667,
-                "last_close": 168,
+                "last_date": "2026-12-09",
+                "sessions": 1668,
+                "last_close": 165,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/amar/"
@@ -697,8 +697,8 @@
             "prices": {
                 "file": "prices/BJTM.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
                 "last_close": 505,
                 "today": null
             },
@@ -724,9 +724,9 @@
             "prices": {
                 "file": "prices/NOBU.json",
                 "first_date": "2019-01-03",
-                "last_date": "2026-12-08",
-                "sessions": 1697,
-                "last_close": 402,
+                "last_date": "2026-12-09",
+                "sessions": 1698,
+                "last_close": 398,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/nobu/"
@@ -751,9 +751,9 @@
             "prices": {
                 "file": "prices/SUPA.json",
                 "first_date": "2025-12-17",
-                "last_date": "2026-12-08",
-                "sessions": 233,
-                "last_close": 462,
+                "last_date": "2026-12-09",
+                "sessions": 234,
+                "last_close": 460,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/supa/"
@@ -778,8 +778,8 @@
             "prices": {
                 "file": "prices/MCOR.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
                 "last_close": 55,
                 "today": null
             },
@@ -805,8 +805,8 @@
             "prices": {
                 "file": "prices/MAYA.json",
                 "first_date": "2019-12-02",
-                "last_date": "2026-12-08",
-                "sessions": 1515,
+                "last_date": "2026-12-09",
+                "sessions": 1516,
                 "last_close": 161,
                 "today": null
             },
@@ -859,8 +859,8 @@
             "prices": {
                 "file": "prices/PNBS.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
                 "last_close": 35,
                 "today": null
             },
@@ -886,9 +886,9 @@
             "prices": {
                 "file": "prices/BCIC.json",
                 "first_date": "2020-07-28",
-                "last_date": "2026-12-08",
-                "sessions": 1129,
-                "last_close": 108,
+                "last_date": "2026-12-09",
+                "sessions": 1130,
+                "last_close": 103,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bcic/"
@@ -913,8 +913,8 @@
             "prices": {
                 "file": "prices/BVIC.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1897,
+                "last_date": "2026-12-09",
+                "sessions": 1898,
                 "last_close": 72,
                 "today": null
             },
@@ -940,8 +940,8 @@
             "prices": {
                 "file": "prices/BABP.json",
                 "first_date": "2019-01-03",
-                "last_date": "2026-12-08",
-                "sessions": 1897,
+                "last_date": "2026-12-09",
+                "sessions": 1898,
                 "last_close": 21,
                 "today": null
             },
@@ -967,9 +967,9 @@
             "prices": {
                 "file": "prices/BSWD.json",
                 "first_date": "2023-12-18",
-                "last_date": "2026-12-08",
-                "sessions": 196,
-                "last_close": 3870,
+                "last_date": "2026-12-09",
+                "sessions": 197,
+                "last_close": 3920,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bswd/"
@@ -994,9 +994,9 @@
             "prices": {
                 "file": "prices/BINA.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1896,
-                "last_close": 3790,
+                "last_date": "2026-12-09",
+                "sessions": 1897,
+                "last_close": 3950,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bina/"
@@ -1048,8 +1048,8 @@
             "prices": {
                 "file": "prices/BNBA.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1900,
+                "last_date": "2026-12-09",
+                "sessions": 1901,
                 "last_close": 715,
                 "today": null
             },
@@ -1075,9 +1075,9 @@
             "prices": {
                 "file": "prices/BREN.json",
                 "first_date": "2023-10-09",
-                "last_date": "2026-12-08",
-                "sessions": 749,
-                "last_close": 2740,
+                "last_date": "2026-12-09",
+                "sessions": 750,
+                "last_close": 2690,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/bren/"
@@ -1102,9 +1102,9 @@
             "prices": {
                 "file": "prices/BYAN.json",
                 "first_date": "2019-01-07",
-                "last_date": "2026-12-08",
-                "sessions": 1681,
-                "last_close": 9200,
+                "last_date": "2026-12-09",
+                "sessions": 1682,
+                "last_close": 9000,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/byan/"
@@ -1129,9 +1129,9 @@
             "prices": {
                 "file": "prices/ADRO.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 2590,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 2410,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/adro/"
@@ -1156,9 +1156,9 @@
             "prices": {
                 "file": "prices/PTBA.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1914,
-                "last_close": 3100,
+                "last_date": "2026-12-09",
+                "sessions": 1915,
+                "last_close": 3040,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/ptba/"
@@ -1183,9 +1183,9 @@
             "prices": {
                 "file": "prices/MEDC.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
-                "last_close": 1260,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
+                "last_close": 1230,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/medc/"
@@ -1210,9 +1210,9 @@
             "prices": {
                 "file": "prices/PGAS.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
-                "last_close": 1625,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
+                "last_close": 1620,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/pgas/"
@@ -1237,9 +1237,9 @@
             "prices": {
                 "file": "prices/ITMG.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
-                "last_close": 24850,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
+                "last_close": 24800,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/itmg/"
@@ -1264,9 +1264,9 @@
             "prices": {
                 "file": "prices/PGEO.json",
                 "first_date": "2023-02-24",
-                "last_date": "2026-12-08",
-                "sessions": 896,
-                "last_close": 860,
+                "last_date": "2026-12-09",
+                "sessions": 897,
+                "last_close": 845,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/pgeo/"
@@ -1291,9 +1291,9 @@
             "prices": {
                 "file": "prices/AKRA.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 1245,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 1240,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/akra/"
@@ -1318,9 +1318,9 @@
             "prices": {
                 "file": "prices/PTRO.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 2310,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 2190,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/ptro/"
@@ -1345,9 +1345,9 @@
             "prices": {
                 "file": "prices/ICBP.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1916,
-                "last_close": 7275,
+                "last_date": "2026-12-09",
+                "sessions": 1917,
+                "last_close": 7200,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/icbp/"
@@ -1372,8 +1372,8 @@
             "prices": {
                 "file": "prices/INDF.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
                 "last_close": 7450,
                 "today": null
             },
@@ -1399,9 +1399,9 @@
             "prices": {
                 "file": "prices/MYOR.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 1515,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 1490,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/myor/"
@@ -1426,9 +1426,9 @@
             "prices": {
                 "file": "prices/UNVR.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 1610,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 1580,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/unvr/"
@@ -1453,9 +1453,9 @@
             "prices": {
                 "file": "prices/CMRY.json",
                 "first_date": "2021-12-06",
-                "last_date": "2026-12-08",
-                "sessions": 1199,
-                "last_close": 4320,
+                "last_date": "2026-12-09",
+                "sessions": 1200,
+                "last_close": 4360,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/cmry/"
@@ -1480,9 +1480,9 @@
             "prices": {
                 "file": "prices/ULTJ.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1914,
-                "last_close": 2000,
+                "last_date": "2026-12-09",
+                "sessions": 1915,
+                "last_close": 1995,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/ultj/"
@@ -1507,9 +1507,9 @@
             "prices": {
                 "file": "prices/AMRT.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1917,
-                "last_close": 1040,
+                "last_date": "2026-12-09",
+                "sessions": 1918,
+                "last_close": 1015,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/amrt/"
@@ -1534,9 +1534,9 @@
             "prices": {
                 "file": "prices/MIDI.json",
                 "first_date": "2019-01-03",
-                "last_date": "2026-12-08",
-                "sessions": 1630,
-                "last_close": 242,
+                "last_date": "2026-12-09",
+                "sessions": 1631,
+                "last_close": 240,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/midi/"
@@ -1561,9 +1561,9 @@
             "prices": {
                 "file": "prices/CPIN.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1913,
-                "last_close": 2290,
+                "last_date": "2026-12-09",
+                "sessions": 1914,
+                "last_close": 2280,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/cpin/"
@@ -1588,9 +1588,9 @@
             "prices": {
                 "file": "prices/JPFA.json",
                 "first_date": "2019-01-02",
-                "last_date": "2026-12-08",
-                "sessions": 1915,
-                "last_close": 1385,
+                "last_date": "2026-12-09",
+                "sessions": 1916,
+                "last_close": 1380,
                 "today": null
             },
             "page": "https://seoultra.id/stocks/idx/jpfa/"
